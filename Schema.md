@@ -10,8 +10,9 @@ Courses taken by a student and grade received are recorded here. This is usually
 `TERM_SHORT_DES:` The name of the term, which can be parsed to separate out fall, winter, etc. terms. 
 
 ## Student-Record Table
+This contains columns that allow us to filter out the types of students we wish to consider, allow their degree outcomes.
 `ENTRY_TYP_SHORT_DES`: Freshman entry, transfer, something else? Usually we set this to freshman.<br/>
-`PRMRY_CRER_CD`: College of admission. 
+`PRMRY_CRER_CD`: College of admission. <br/>
 `FIRST_TERM_ATTND_CD:` First term of attendance. <br/>
 `FIRST_TERM_ATTND_SHORT_DES:` Name of the first term of attendance. <br/>
 `LAST_TERM_ATTND_CD:` Last term (usually in which a degree was granted). <br/>
