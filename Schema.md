@@ -12,7 +12,7 @@ Courses taken by a student and grade received are recorded here. This may be mul
 
 ## Student-Course Table
 
-`FIRST_TERM_ATTND_CD:`
+`FIRST_TERM_ATTND_CD:` 
 `FIRST_TERM_ATTND_SHORT_DES:`
 `LAST_TERM_ATTND_CD:`
 `LAST_TERM_ATTND_SHORT_DES:`
