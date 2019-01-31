@@ -2,8 +2,7 @@
 Student data is arranged into two tables. The columns in these tables are as-is in LARC at Michigan. This should be sufficient to take advantage of most of the tools we have here.
 
 ## Student-Course Table
-Courses taken by a student and grade received are recorded here. This may be multiple lines per student.
-
+Courses taken by a student and grade received are recorded here. This is usually multiple lines per student, and forms the basis for the courses that will be considered in the similarity calculation.
 `STDNT_ID:` Anonymous ID of the student, used to merge with columns of the student record table.   
 `SBJCT_CD:` Subject area of course.   
 `CATLG_NBR:` Catalog number of the course.   
@@ -11,7 +10,8 @@ Courses taken by a student and grade received are recorded here. This may be mul
 `TERM_SHORT_DES:` The name of the term, which can be parsed to separate out fall, winter, etc. terms. 
 
 ## Student-Record Table
-
+`ENTRY_TYP_SHORT_DES`: Freshman entry, transfer, something else? Usually we set this to freshman.<br/>
+`PRMRY_CRER_CD`: College of admission. 
 `FIRST_TERM_ATTND_CD:` First term of attendance. <br/>
 `FIRST_TERM_ATTND_SHORT_DES:` Name of the first term of attendance. <br/>
 `LAST_TERM_ATTND_CD:` Last term (usually in which a degree was granted). <br/>
