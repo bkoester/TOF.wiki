@@ -10,7 +10,7 @@ Courses taken by a student and grade received are recorded here. This may be mul
 `TERM_CD:` Term the course was taken. <br/>
 `TERM_SHORT_DES:` The name of the term, which can be parsed to separate out fall, winter, etc. terms. 
 
-## Student-Course Table
+## Student-Record Table
 
 `FIRST_TERM_ATTND_CD:` First term of attendance. <br/>
 `FIRST_TERM_ATTND_SHORT_DES:` Name of the first term of attendance. <br/>
