@@ -14,7 +14,7 @@ Courses taken by a student and grade received are recorded here. This is usually
 
 ## Student-Record Table
 This contains columns that allow us to filter out the types of students we wish to consider, allow their degree outcomes.<br/>
-`
+**`STDNT_ID`**: Anonymous ID of the student, used to merge with columns of the student course table.
 `ENTRY_TYP_SHORT_DES`: Freshman entry, transfer, something else? Usually we set this to freshman.<br/>
 **`PRMRY_CRER_CD`:** College of admission. <br/>
 **`FIRST_TERM_ATTND_CD:`** First term of attendance. <br/>
