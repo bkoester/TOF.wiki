@@ -4,13 +4,13 @@ Student data is arranged into two tables. The columns in these tables are as-is 
 ## Student-Course Table
 Courses taken by a student and grade received are recorded here. This is usually multiple lines per student, and forms the basis for the courses that will be considered in the similarity calculation.<br/>
 **`STDNT_ID:`** Anonymous ID of the student, used to merge with columns of the student record table.  
-`SBJCT_CD:` Subject area of course.  
-`CATLG_NBR:` Catalog number of the course.  
-`CRSE_ID_CD:` A unique course code that is fixed over all terms, AND over changes to the catalog number.<br/> 
-`TERM_CD:` Institution specific term the course was taken. <br/>
+**`SBJCT_CD:`** Subject area of course.  
+**`CATLG_NBR:`** Catalog number of the course.  
+**`CRSE_ID_CD:`** A unique course code that is fixed over all terms, AND over changes to the catalog number.<br/> 
+**`TERM_CD:`** Institution specific term the course was taken. <br/>
 `TERM_SHORT_DES:` The name of the term, which can be parsed to separate out fall, winter, etc. terms. 
-`GRD_PNTS_PER_UNIT_NBR:` Translation of final course grade to numerical scale.
-`UNITS_ERND_NBR:` Credits earned for course completion.
+**`GRD_PNTS_PER_UNIT_NBR:`** Translation of final course grade to numerical scale.
+**`UNITS_ERND_NBR:`** Credits earned for course completion.
 
 ## Student-Record Table
 This contains columns that allow us to filter out the types of students we wish to consider, allow their degree outcomes.<br/>
