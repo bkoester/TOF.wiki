@@ -3,7 +3,7 @@ Student data is arranged into two tables. The columns in these tables are as-is 
 
 ## Student-Course Table
 Courses taken by a student and grade received are recorded here. This is usually multiple lines per student, and forms the basis for the courses that will be considered in the similarity calculation.<br/>
-`**STDNT_ID:**` Anonymous ID of the student, used to merge with columns of the student record table.  
+**`STDNT_ID:`** Anonymous ID of the student, used to merge with columns of the student record table.  
 `SBJCT_CD:` Subject area of course.  
 `CATLG_NBR:` Catalog number of the course.  
 `CRSE_ID_CD:` A unique course code that is fixed over all terms, AND over changes to the catalog number.<br/> 
