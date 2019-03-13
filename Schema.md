@@ -8,9 +8,9 @@ Courses taken by a student and grade received are recorded here. This is usually
 **`CATLG_NBR:`** Catalog number of the course.  
 **`CRSE_ID_CD:`** A unique course code that is fixed over all terms, AND over changes to the catalog number.<br/> 
 **`TERM_CD:`** Institution specific term the course was taken. <br/>
-`TERM_SHORT_DES:` The name of the term, which can be parsed to separate out fall, winter, etc. terms. 
-**`GRD_PNTS_PER_UNIT_NBR:`** Translation of final course grade to numerical scale.
-**`UNITS_ERND_NBR:`** Credits earned for course completion.
+`TERM_SHORT_DES:` The name of the term, which can be parsed to separate out fall, winter, etc. terms.<br/> 
+**`GRD_PNTS_PER_UNIT_NBR:`** Translation of final course grade to numerical scale.<br/>
+**`UNITS_ERND_NBR:`** Credits earned for course completion.<br/>
 
 ## Student-Record Table
 This contains columns that allow us to filter out the types of students we wish to consider, allow their degree outcomes.<br/>
