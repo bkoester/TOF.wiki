@@ -16,8 +16,8 @@ Courses taken by a student and grade received are recorded here. This is usually
 This contains columns that allow us to filter out the types of students we wish to consider, allow their degree outcomes.<br/>
 **`STDNT_ID`**: Anonymous ID of the student, used to merge with columns of the student course table.<br/>
 `ENTRY_TYP_SHORT_DES`: Freshman entry, transfer, something else? Usually we set this to freshman.<br/>
-**`PRMRY_CRER_CD`:** College of admission. <br/>
-**`FIRST_TERM_ATTND_CD:`** First term of attendance. <br/>
+`PRMRY_CRER_CD`: College of admission. <br/>
+`FIRST_TERM_ATTND_CD:` First term of attendance. <br/>
 `FIRST_TERM_ATTND_SHORT_DES:` Name of the first term of attendance. <br/>
 `LAST_TERM_ATTND_CD:` Last term (usually in which a degree was granted). <br/>
 `LAST_TERM_ATTND_SHORT_DES:` Description of the last term.<br/>
@@ -25,5 +25,6 @@ This contains columns that allow us to filter out the types of students we wish 
 `STDNT_DMSTC_UNDREP_MNRTY_CD:` Under-represented minority code.<br/>
 **`MAX_ACT_MATH_SCR:`** Maximum ACT Math Score<br/>
 **`MAX_ACT_ENGL_SCR:`** Maximum ACT English Score<br/>
+**`HS_GPA:`** High School GPA.
 `PRNT_MAX_ED_LVL_DES:` Maximum parent level education.<br/>
 `UM_DGR_X_MAJOR_Y_DES:` Degree(s) and major(s) received (X = 1,2, Y=1,2). This allows us to pick up 2x,3x majors.
